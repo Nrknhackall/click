@@ -2,6 +2,9 @@
 
 Unreleased
 
+- When `show_envvar=True` and `auto_envvar_prefix` is set, include the derived
+  environment variable name in parameter error messages. {issue}`3914`
+
 - The old parser, deprecated in 8.2, is removed. {meth}`Command.parse_args`
   parses arguments directly. {issue}`2205`
 
